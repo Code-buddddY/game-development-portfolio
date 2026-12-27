@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tushar — 3D Artist & Technical Artist</title>
+<meta name="description" content="Portfolio of Tushar, a 3D artist and technical artist making real-time characters, environments and games in Blender and Unity.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Tushar — 3D Artist & Technical Artist">
+<meta property="og:description" content="Real-time characters, environments and games in Blender and Unity.">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:#fff;--soft:#f3f4f6;--ink:#14161a;--mut:#5d636e;--line:#e3e5e9;--acc:#1746d1;--on:#fff}
+@media(prefers-color-scheme:dark){:root{--bg:#121316;--soft:#1c1e23;--ink:#f1f2f4;--mut:#a2a8b3;--line:#2b2e35;--acc:#8aa6ff;--on:#0d1020}}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 "Schibsted Grotesk",system-ui,sans-serif}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+.wrap{max-width:1180px;margin:auto;padding:0 20px}
+header{display:flex;flex-wrap:wrap;gap:20px;justify-content:space-between;align-items:end;padding-top:48px;padding-bottom:32px}
+h1{font-size:clamp(2rem,5vw,3rem);line-height:1.1;letter-spacing:-.02em}
+header p{color:var(--mut);max-width:56ch;margin-top:8px}
+.actions{display:flex;flex-wrap:wrap;gap:8px}
+.btn,.filters button,.x{font:500 .92rem/1 inherit;font-family:inherit;border:1px solid var(--line);background:none;color:var(--ink);padding:12px 18px;border-radius:99px;cursor:pointer;text-decoration:none}
+.btn.main{background:var(--acc);border-color:var(--acc);color:var(--on)}
+nav{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;justify-content:space-between;gap:12px;padding-top:12px;padding-bottom:12px;overflow-x:auto;white-space:nowrap}
+.filters{display:flex;gap:6px}
+.filters button{border-color:transparent}
+.filters button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+nav .links{display:flex;gap:20px;align-items:center}
+nav .links a{text-decoration:none;color:var(--mut)}
+#work{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:36px 24px;padding-top:28px;padding-bottom:72px;scroll-margin-top:60px}
+.card{display:block;text-decoration:none}
+.card .cover{aspect-ratio:4/3;background:var(--soft);border-radius:8px;overflow:hidden}
+.cover{position:relative}
+.cover video{position:absolute;inset:0}
+.cover img,.cover video{width:100%;height:100%;object-fit:cover;display:block}
+.card h2{font-size:1.05rem;margin-top:12px}
+.card p{color:var(--mut);font-size:.9rem}
+.card:hover h2{color:var(--acc);text-decoration:underline}
+.card[hidden]{display:none}
+section{border-top:1px solid var(--line);padding:56px 0;scroll-margin-top:60px}
+section h2{font-size:1.6rem;margin-bottom:24px}
+.job{display:grid;grid-template-columns:200px 1fr;gap:8px 32px;margin-bottom:28px}
+.job span,.muted{color:var(--mut)}
+.job p{max-width:68ch}
+figure:not(:has(img)){display:none}
+.tools{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.tools>span{display:flex;align-items:center;gap:6px;font-size:.82rem;font-weight:500;background:var(--soft);padding:5px 10px;border-radius:6px}
+.tools svg,.tools i{width:16px;height:16px;flex:none}
+.tools i{font:700 9px/16px sans-serif;font-style:normal;text-align:center;color:#fff;border-radius:3px}
+#software{margin-bottom:40px}
+#software .tools{gap:12px}
+#software .tools>span{font-size:1rem;padding:14px 18px;border:1px solid var(--line)}
+#software svg,#software i{width:30px;height:30px}
+#software i{font-size:14px;line-height:30px;border-radius:6px}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px}
+dialog{width:min(980px,100%);max-width:100%;height:100%;max-height:100%;margin:auto;border:0;padding:0 20px 48px;background:var(--bg);color:var(--ink)}
+dialog::backdrop{background:#000c}
+body:has(dialog[open]){overflow:hidden}
+.top{position:sticky;top:0;background:var(--bg);display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 0}
+dialog h2{font-size:1.8rem;line-height:1.2;margin:12px 0}
+dialog p{max-width:68ch;margin-bottom:12px}
+dialog img{cursor:zoom-in}
+#zoom{width:100%;padding:12px;background:#000;cursor:zoom-out}
+#zoom img{width:100%;height:100%;object-fit:contain;margin:0;background:none;cursor:zoom-out}
+dialog img,dialog video{display:block;width:100%;height:auto;margin-top:16px;border-radius:8px;background:var(--soft)}
+@media(max-width:640px){.job{grid-template-columns:1fr}nav .links{display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="wrap">
+  <div>
+    <h1>Tushar</h1>
+    <p>3D artist and technical artist in Delhi, India. I build characters and environments that run well in real time, from Blender to web and Unity. Available for studio roles and freelance work.</p>
+  </div>
+  <div class="actions">
+    <a class="btn main" href="mailto:tushar2005sbm@gmail.com">Email me</a>
+    <a class="btn" href="assets/TusharResume.pdf" target="_blank" rel="noopener">View resume</a>
+    <a class="btn" href="https://www.linkedin.com/in/tushar-0b54a128b/" target="_blank" rel="noopener">LinkedIn</a>
+  </div>
+</header>
+
+<nav aria-label="Portfolio">
+  <div class="wrap">
+    <div class="filters">
+      <button aria-pressed="true" data-f="all">All work</button>
+      <button aria-pressed="false" data-f="char">Characters</button>
+      <button aria-pressed="false" data-f="env">Environments and models</button>
+      <button aria-pressed="false" data-f="game">Games</button>
+    </div>
+    <div class="links"><a href="#experience">Experience</a><a href="#about">About</a></div>
+  </div>
+</nav>
+
+<main>
+<div id="work" class="wrap"></div>
+
+<section id="experience">
+  <div class="wrap">
+    <h2>Experience</h2>
+    <div class="job"><span>Jun 2026 – present</span><p><b>2D Character Props Artist and Spine Animator (Intern), Solano Games</b><br>Modular props and costumes in Krita, plus character rigging and animation in Spine2D.</p></div>
+    <div class="job"><span>Nov 2025 – Jul 2026</span><p><b>3D Designer → Junior Technical Artist, SoraMinds LLC</b><br>Mid-poly web avatars: draw-call budgets, smaller GLB files, OMR texture packing, rigging, visemes, and mesh standards shared with frontend developers.</p></div>
+    <div class="job"><span>Jul 2025 – Oct 2025</span><p><b>Level Designer and 3D Blockout Artist (Intern), Yuneko Studios</b><br>Built 40+ levels and 60+ blockouts, and logged 30+ visual and performance issues for <a href="https://apps.apple.com/us/app/adventures-of-slime/id6747794416" target="_blank" rel="noopener">Adventures of Slime on the App Store</a>.</p></div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <h2>Software</h2>
+    <div id="software"></div>
+    <h2>Skills</h2>
+    <div class="skills">
+      <p><b>3D art</b><br><span class="muted">Blender, Substance 3D Painter, retopology, UVs, PBR</span></p>
+      <p><b>Rigging and animation</b><br><span class="muted">Weight painting, shape keys, visemes, NLA, Spine2D</span></p>
+      <p><b>Real-time</b><br><span class="muted">GLB/glTF, texture packing, draw-call and polycount budgets</span></p>
+      <p><b>Engine and code</b><br><span class="muted">Unity, C#, Python, Git</span></p>
+    </div>
+    <p class="muted" style="margin-top:24px">BCA (AI/ML), Sushant University, Gurgaon, 2023 – 2026</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Have a project or an open role?</h2>
+    <div class="actions">
+      <a class="btn main" href="mailto:tushar2005sbm@gmail.com">tushar2005sbm@gmail.com</a>
+      <button class="btn" id="copy">Copy email</button>
+      <a class="btn" href="https://github.com/Code-buddddY" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<dialog aria-labelledby="t"></dialog>
+<dialog id="zoom" aria-label="Full-size image"><img alt=""></dialog>
+
+<script>
+const T={"Blender":["#E87D0D","M12.51 13.214c.046-.8.438-1.506 1.03-2.006a3.424 3.424 0 0 1 2.212-.79c.85 0 1.631.3 2.211.79.592.5.983 1.206 1.028 2.005.045.823-.285 1.586-.865 2.153a3.389 3.389 0 0 1-2.374.938 3.393 3.393 0 0 1-2.376-.938c-.58-.567-.91-1.33-.865-2.152M7.35 14.831c.006.314.106.922.256 1.398a7.372 7.372 0 0 0 1.593 2.757 8.227 8.227 0 0 0 2.787 2.001 8.947 8.947 0 0 0 3.66.76 8.964 8.964 0 0 0 3.657-.772 8.285 8.285 0 0 0 2.785-2.01 7.428 7.428 0 0 0 1.592-2.762 6.964 6.964 0 0 0 .25-3.074 7.123 7.123 0 0 0-1.016-2.779 7.764 7.764 0 0 0-1.852-2.043h.002L13.566 2.55l-.02-.015c-.492-.378-1.319-.376-1.86.002-.547.382-.609 1.015-.123 1.415l-.001.001 3.126 2.543-9.53.01h-.013c-.788.001-1.545.518-1.695 1.172-.154.665.38 1.217 1.2 1.22V8.9l4.83-.01-8.62 6.617-.034.025c-.813.622-1.075 1.658-.563 2.313.52.667 1.625.668 2.447.004L7.414 14s-.069.52-.063.831zm12.09 1.741c-.97.988-2.326 1.548-3.795 1.55-1.47.004-2.827-.552-3.797-1.538a4.51 4.51 0 0 1-1.036-1.622 4.282 4.282 0 0 1 .282-3.519 4.702 4.702 0 0 1 1.153-1.371c.942-.768 2.141-1.183 3.396-1.185 1.256-.002 2.455.41 3.398 1.175.48.391.87.854 1.152 1.367a4.28 4.28 0 0 1 .522 1.706 4.236 4.236 0 0 1-.239 1.811 4.54 4.54 0 0 1-1.035 1.626",""],"Substance Painter":["#2f9e44",null,"Pt"],"Unity":["currentColor","m12.9288 4.2939 3.7997 2.1929c.1366.077.1415.2905 0 .3675l-4.515 2.6076a.4192.4192 0 0 1-.4246 0L7.274 6.8543c-.139-.0745-.1415-.293 0-.3675l3.7972-2.193V0L1.3758 5.5977V16.793l3.7177-2.1456v-4.3858c-.0025-.1565.1813-.2682.318-.1838l4.5148 2.6076a.4252.4252 0 0 1 .2136.3676v5.2127c.0025.1565-.1813.2682-.3179.1838l-3.7996-2.1929-3.7178 2.1457L12 24l9.6954-5.5977-3.7178-2.1457-3.7996 2.1929c-.1341.082-.3229-.0248-.3179-.1838V13.053c0-.1565.087-.2956.2136-.3676l4.5149-2.6076c.134-.082.3228.0224.3179.1838v4.3858l3.7177 2.1456V5.5977L12.9288 0Z",""],"C#":["#7b3fb5",null,"C#"],"Spine2D":["#e0452c",null,"Sp"],"Krita":["#3BABFF","M.652.76a.625.625 0 00-.5.246c-.352.448-.035.898.362 1.262.206.189 1.77 1.794 3.428 3.527a11.054 11.054 0 011.815-1.983C3.667 2.515 1.694 1.266 1.461 1.1 1.201.914.917.762.652.76zm5.105 3.052c1.848 1.148 3.786 2.332 4.693 2.84 1.469.821 3.758 2.684 4.092 4.434.535.466 2.182 1.916 2.596 2.413.698-.211 1.518.133 2.06 1.12.866 1.583.227 3.747-1.968 4.988a5.42 5.42 0 01-.296.267l.296-.267c1.14-1.468-.714-2.44-1.175-3.864a2.06 2.06 0 01-.11-.78c-.533-.282-2.11-1.452-2.795-1.965-1.801.16-4.207-1.773-5.35-3.08-.7-.802-2.32-2.517-3.858-4.123a11.052 11.052 0 00-2.046 6.393A11.052 11.052 0 1012.948 1.136c-2.64.004-5.19.954-7.19 2.676zm8.71 7.552c-.515.126-.968.831-1.118 1.306-.038.115-.04.303.066.342.802.592 1.556 1.168 2.4 1.7.162-.393.746-.963 1.096-1.2zm-11.53 1.639c.812 1.898 5.798 7.17 12.06 2.695a2.07 2.07 0 00.114.715c.46 1.42 2.36 2.427 1.238 3.89-2.135 1.364-5 1.201-6.989.528-3.558-1.204-5.914-4.332-6.424-7.828zm13.782.7a.771.771 0 00-.065.049c-.004.003-.008.008-.011.008.003-.003.007-.008.01-.008.024-.015.044-.034.066-.048z",""],"Python":["#3776AB","M14.25.18l.9.2.73.26.59.3.45.32.34.34.25.34.16.33.1.3.04.26.02.2-.01.13V8.5l-.05.63-.13.55-.21.46-.26.38-.3.31-.33.25-.35.19-.35.14-.33.1-.3.07-.26.04-.21.02H8.77l-.69.05-.59.14-.5.22-.41.27-.33.32-.27.35-.2.36-.15.37-.1.35-.07.32-.04.27-.02.21v3.06H3.17l-.21-.03-.28-.07-.32-.12-.35-.18-.36-.26-.36-.36-.35-.46-.32-.59-.28-.73-.21-.88-.14-1.05-.05-1.23.06-1.22.16-1.04.24-.87.32-.71.36-.57.4-.44.42-.33.42-.24.4-.16.36-.1.32-.05.24-.01h.16l.06.01h8.16v-.83H6.18l-.01-2.75-.02-.37.05-.34.11-.31.17-.28.25-.26.31-.23.38-.2.44-.18.51-.15.58-.12.64-.1.71-.06.77-.04.84-.02 1.27.05zm-6.3 1.98l-.23.33-.08.41.08.41.23.34.33.22.41.09.41-.09.33-.22.23-.34.08-.41-.08-.41-.23-.33-.33-.22-.41-.09-.41.09zm13.09 3.95l.28.06.32.12.35.18.36.27.36.35.35.47.32.59.28.73.21.88.14 1.04.05 1.23-.06 1.23-.16 1.04-.24.86-.32.71-.36.57-.4.45-.42.33-.42.24-.4.16-.36.09-.32.05-.24.02-.16-.01h-8.22v.82h5.84l.01 2.76.02.36-.05.34-.11.31-.17.29-.25.25-.31.24-.38.2-.44.17-.51.15-.58.13-.64.09-.71.07-.77.04-.84.01-1.27-.04-1.07-.14-.9-.2-.73-.25-.59-.3-.45-.33-.34-.34-.25-.34-.16-.33-.1-.3-.04-.25-.02-.2.01-.13v-5.34l.05-.64.13-.54.21-.46.26-.38.3-.32.33-.24.35-.2.35-.14.33-.1.3-.06.26-.04.21-.02.13-.01h5.84l.69-.05.59-.14.5-.21.41-.28.33-.32.27-.35.2-.36.15-.36.1-.35.07-.32.04-.28.02-.21V6.07h2.09l.14.01zm-6.47 14.25l-.23.33-.08.41.08.41.23.33.33.23.41.08.41-.08.33-.23.23-.33.08-.41-.08-.41-.23-.33-.33-.23-.41-.08-.41.08z",""],"Git":["#F05032","M23.546 10.93L13.067.452c-.604-.603-1.582-.603-2.188 0L8.708 2.627l2.76 2.76c.645-.215 1.379-.07 1.889.441.516.515.658 1.258.438 1.9l2.658 2.66c.645-.223 1.387-.078 1.9.435.721.72.721 1.884 0 2.604-.719.719-1.881.719-2.6 0-.539-.541-.674-1.337-.404-1.996L12.86 8.955v6.525c.176.086.342.203.488.348.713.721.713 1.883 0 2.6-.719.721-1.889.721-2.609 0-.719-.719-.719-1.879 0-2.598.182-.18.387-.316.605-.406V8.835c-.217-.091-.424-.222-.6-.401-.545-.545-.676-1.342-.396-2.009L7.636 3.7.45 10.881c-.6.605-.6 1.584 0 2.189l10.48 10.477c.604.604 1.582.604 2.186 0l10.43-10.43c.605-.603.605-1.582 0-2.187",""]};
+const F='https://media.fab.com/image_previews/gallery_images/';
+const I='blender/B_images/', V='blender/B_videos/';
+const seq=(n,c)=>Array.from({length:c},(_,i)=>I+n+(i+1)+'.jpeg');
+// Edit projects here. Order = order on the page.
+const icon=n=>{const [c,d,t]=T[n];return d?`<svg viewBox="0 0 24 24" fill="${c}" aria-hidden="true"><path d="${d}"/></svg>`:`<i style="background:${c}" aria-hidden="true">${t}</i>`};
+const chips=a=>`<span class="tools">${a.map(n=>`<span>${icon(n)}${n}</span>`).join('')}</span>`;
+// If an image is missing, try the other common file types.
+function nx(im,fallback){
+  const t=+im.dataset.t||0, ex=['png','jpg','jpeg'];
+  im.dataset.base=im.dataset.base||im.getAttribute('src').replace(/\.\w+$/,'');
+  if(t<ex.length){im.dataset.t=t+1; im.src=im.dataset.base+'.'+ex[t]}
+  else if(fallback){im.onerror=null; im.src=fallback}
+  else im.remove();
+}
+const P=[
+ {id:'sora',tools:['Blender','Substance Painter'],cat:'char',title:'Sora, AI agent avatar',meta:'Client work for SoraMinds, real-time character',cover:I+'Styalized Character_Render.png',
+  text:'Semi-realistic mid-poly avatar for SoraMinds’ web platform, with facial shape keys for lip-sync and expression.',role:'Modeling, rigging, blendshapes, web optimization',media:[I+'Styalized Character_Render.png',I+'sora.png',I+'sora-mesh.png']},
+ {id:'mobile-aliens',tools:['Blender','Substance Painter'],cat:'char',title:'Mobile Game-Ready Aliens',meta:'Set of six original creature characters',cover:I+'aliens-all.png',fallback:I+'alien-poster.png',
+  text:'Six original alien characters designed as game-ready assets for mobile, shown with their mesh views.',role:'Concept, modeling and texturing',media:[I+'aliens-all.png',I+'aliens-mesh.png']},
+ {id:'finos-abyss',tools:['Blender','Substance Painter','Unity'],cat:'env char',title:'Alien Biomes: Fino’s Abyss',meta:'Published asset pack, Unity URP',cover:'blender/fino/Abyss_renders (1).png',fallback:F+'1f0daae8-2edc-4685-b612-3f8e63915a5b/8715bf33-7bbd-41b0-8bb5-10168dce81fe.jpg',
+  text:'A stylized deep-sea kit for mobile and PC: the alien Fino, 20 modular props and plants, 3 color versions, ready-made sets and a demo scene. Low-poly with 1024 px textures. Store previews add lighting and effects that are not part of the pack.',role:'Asset creation and publishing',
+  link:'https://www.fab.com/listings/c3b9ba65-b96a-4365-99e2-ed538eb5366f',linkText:'View on Fab',media:Array.from({length:7},(_,i)=>'blender/fino/Abyss_renders ('+(i+1)+').png')},
+ {id:'lantern',tools:['Blender','Substance Painter'],cat:'env',title:'Vintage Lantern',meta:'Game prop, high poly to textured model',cover:I+'Lantern_Highpoly.png',
+  text:'A weathered oil lantern taken through a full prop workflow: high-poly and low-poly modeling, UV layout and texturing.',role:'Modeling, UV unwrapping, texturing',
+  media:['Highpoly','Textured','Wireframe','UV','Textures'].map(n=>I+'Lantern_'+n+'.png'),
+  captions:['High-poly render','Textured model','Wireframe','UV layout','Texture maps']},
+ {id:'ecobot',tools:['Blender','Substance Painter'],cat:'char',title:'Ecobot',meta:'Client work for SoraMinds, stylized character',cover:I+'Food_Men_Render.png',
+  text:'Ecobot is a shopping-assistant avatar for the EcoXMall product.',role:'3D character design in Blender',media:[I+'Food_Men_Render.png',I+'ecobot.gif']},
+ {id:'haunted-hospital',tools:['Blender'],cat:'env',title:'Haunted Hospital',meta:'Environment and lighting, Blender',cover:I+'horror1.jpeg',
+  text:'A horror environment where props and lighting build the tension.',role:'Modeling, set dressing, lighting',media:seq('horror',3)},
+ {id:'chandrayaan',tools:['Blender'],cat:'env',title:'Chandrayaan-3 Lander',meta:'Hard-surface model, Blender',cover:I+'chandrayaan1.jpeg',
+  text:'A study of India’s lunar lander with mission-inspired materials.',role:'Modeling and texturing',media:seq('chandrayaan',2)},
+ {id:'starship',tools:['Blender'],cat:'env',title:'Nebula Starship',meta:'Sci-fi hard surface, Blender',cover:I+'spaceship1.jpeg',
+  text:'A spacecraft with a textured hull and emissive propulsion.',role:'Modeling, texturing, lighting',media:seq('spaceship',3)},
+ {id:'slime',tools:['Unity','C#','Blender'],cat:'game',title:'Adventures of Slime',meta:'Published mobile platformer, Yuneko Studios',cover:'https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7b/d5/02/7bd5024e-f865-ff06-f247-9e43e4b0720c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1200x630wa.jpg',
+  text:'A puzzle platformer where a slime bounces, stretches and inflates past obstacles. I worked on it at Yuneko Studios, building 40+ playable levels.',role:'Level design and 3D blockouts',
+  link:'https://apps.apple.com/us/app/adventures-of-slime/id6747794416',linkText:'View on the App Store',media:['Unity/slime1.png','Unity/slime2.png']},
+ {id:'deathnight',tools:['Unity','C#'],cat:'game',title:'DeathNight Zombies',meta:'First-person shooter, Unity and C#',video:'Unity/DeathNightZombie.mp4',
+  text:'Zombie survival with NavMesh AI enemies, health and combat systems.',role:'Game development and environment art',link:'https://github.com/Code-buddddY/DeathNight-Zombies',media:['Unity/DeathNightZombie.mp4']}
+];
+const work=document.getElementById('work'), dlg=document.querySelector('dialog');
+document.getElementById('software').innerHTML=chips(Object.keys(T));
+work.innerHTML=P.map(p=>`<a class="card${p.off?' off':''}" href="#${p.id}" data-c="${p.cat}">
+<div class="cover">${p.video?`<video src="${p.video}#t=1" preload="metadata" muted playsinline></video>`:`<img src="${p.cover}" alt="" loading="lazy" onerror="nx(this,'${p.fallback||''}')">`}</div>
+<h2>${p.title}</h2><p>${p.meta}</p>${chips(p.tools)}</a>`).join('');
+
+document.querySelectorAll('.filters button').forEach(b=>b.onclick=()=>{
+  document.querySelectorAll('.filters button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+  const f=b.dataset.f;
+  work.querySelectorAll('.card').forEach(c=>c.hidden=f!=='all'&&!c.dataset.c.includes(f));
+});
+
+// Each project has its own link (e.g. yoursite.com/#sora) to send to clients.
+function show(){
+  const i=P.findIndex(p=>'#'+p.id===location.hash);
+  if(i<0){if(dlg.open)dlg.close();dlg.innerHTML='';return}
+  const p=P[i], L=P.filter(x=>!x.off||x===p), at=L.indexOf(p), n=L[(at+1)%L.length];
+  dlg.innerHTML=`<div class="top"><button class="x">Close</button><span class="muted">${at+1} of ${L.length}</span><a class="btn" href="#${n.id}">Next: ${n.title}</a></div>
+  <h2 id="t">${p.title}</h2><p>${p.text}</p><p class="muted">My role: ${p.role}</p>${chips(p.tools)}
+  ${p.link?`<p><a href="${p.link}" target="_blank" rel="noopener">${p.linkText||'View source on GitHub'}</a></p>`:''}
+  ${p.media.map((m,k)=>m.endsWith('.mp4')?`<video src="${m}" controls playsinline preload="metadata" onerror="this.remove()"></video>`:`<figure><img src="${m}" alt="${p.title}, view ${k+1}" loading="lazy" onerror="${m.endsWith('.gif')?'this.remove()':'nx(this)'}">${p.captions?`<p class="muted">${p.captions[k]}</p>`:''}</figure>`).join('')}`;
+  dlg.querySelector('.x').onclick=()=>dlg.close();
+  if(!dlg.open)dlg.showModal();
+  dlg.scrollTop=0;
+}
+dlg.addEventListener('close',()=>{
+  if(dlg.open)return;
+  dlg.innerHTML='';
+  history.replaceState(null,'',location.pathname+location.search);
+});
+addEventListener('hashchange',show);
+
+// Click an image to see it full screen.
+const zoom=document.getElementById('zoom');
+dlg.addEventListener('click',e=>{
+  if(e.target.tagName!=='IMG')return;
+  zoom.firstElementChild.src=e.target.src; zoom.showModal();
+});
+zoom.onclick=()=>zoom.close();
+
+// Left and right arrow keys move between projects.
+addEventListener('keydown',e=>{
+  const step={ArrowRight:1,ArrowLeft:-1}[e.key];
+  const i=P.findIndex(p=>'#'+p.id===location.hash);
+  if(!step||i<0||zoom.open||e.target.tagName==='VIDEO')return;
+  const L=P.filter(x=>!x.off||x===P[i]);
+  location.hash=L[(L.indexOf(P[i])+step+L.length)%L.length].id;
+});
+
+// Video previews: on hover with a mouse, on scroll with touch.
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const touch=matchMedia('(hover:none)').matches;
+function play(card,on){
+  const p=P.find(x=>'#'+x.id===card.getAttribute('href'));
+  let v=card.querySelector('video');
+  if(!v){
+    if(!on||!p.preview)return;
+    v=Object.assign(document.createElement('video'),{src:p.preview,muted:true,loop:true,playsInline:true});
+    card.querySelector('.cover').append(v);
+  }
+  v.loop=true;
+  if(on)v.play().catch(()=>{});
+  else{v.pause(); if(p.preview){v.remove()}}
+}
+if(!calm){
+  const seen=new IntersectionObserver(es=>es.forEach(e=>play(e.target,e.isIntersecting)),{threshold:.8});
+  work.querySelectorAll('.card').forEach(c=>{
+    if(touch)seen.observe(c);
+    else{c.onmouseenter=c.onfocus=()=>play(c,true); c.onmouseleave=c.onblur=()=>play(c,false)}
+  });
+}
+
+document.getElementById('copy').onclick=async e=>{
+  const b=e.target;
+  try{await navigator.clipboard.writeText('tushar2005sbm@gmail.com'); b.textContent='Email copied'}
+  catch{b.textContent='Copy failed, select the address'}
+  setTimeout(()=>b.textContent='Copy email',2500);
+};
+show();
+</script>
+</body>
+</html>
